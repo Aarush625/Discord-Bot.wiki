@@ -65,13 +65,13 @@ Welcome to the official documentation for `GamingSamyLife`'s Discord Bot!
 ## 💬 Interaction Examples
 
 ### 💋 Kiss Detected
-![Kiss Detected](https://github.com/user-attachments/assets/f1f7d4b4-ec36-419c-bcd9-b45dc8e8db77)  
+![Kiss Detected](https://github.com/user-attachments/assets/1980797a-67a1-4e46-85d5-cd9dcfe5b44c)  
 *AwakenAvacado kissed MYTH_BEAST#7042*
 
 ---
 
 ### 👉 Poke Interaction
-![That was a hard one](/assets/Poke.png)  
+![That was a hard one](https://github.com/user-attachments/assets/f1f7d4b4-ec36-419c-bcd9-b45dc8e8db77) 
 *MYTH_BEAST poked AwakenAvacado#7273*
 
 ---
