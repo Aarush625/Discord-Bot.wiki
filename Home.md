@@ -65,7 +65,7 @@ Welcome to the official documentation for `GamingSamyLife`'s Discord Bot!
 ## 💬 Interaction Examples
 
 ### 💋 Kiss Detected
-![Kiss Detected](/assets/Kiss.png)  
+![Kiss Detected](https://github.com/user-attachments/assets/f1f7d4b4-ec36-419c-bcd9-b45dc8e8db77)  
 *AwakenAvacado kissed MYTH_BEAST#7042*
 
 ---
